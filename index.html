@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="kk" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экологиялық мәдениет және қазақ халқының тарихи тәжірибесі</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Montserrat for Kazakh cyrillic support -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        emerald: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            800: '#065f46',
+                            900: '#064e3b',
+                        },
+                        amber: {
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .traditional-pattern {
+            background-image: radial-gradient(circle at 1px 1px, rgba(6, 95, 70, 0.05) 1px, transparent 0);
+            background-size: 20px 20px;
+        }
+        .text-shadow-sm {
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-[#faf9f5] text-slate-800 font-sans antialiased traditional-pattern min-h-screen flex flex-col justify-between">
+
+
+    <!-- НАВИГАЦИЯ -->
+    <header class="sticky top-0 z-50 bg-emerald-900/95 backdrop-blur-md text-white border-b border-emerald-800/40 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <!-- Традициялық ою-өрнек стиліндегі логотип (SVG) -->
+                <svg class="w-8 h-8 text-amber-500 fill-current" viewBox="0 0 24 24">
+                    <path d="M12,2A10,10,0,0,0,2,12a10,10,0,0,0,10,10,10,10,0,0,0,10-10A10,10,0,0,0,12,2Zm0,18a8,8,0,0,1-8-8,8,8,0,0,1,8-8,8,8,0,0,1,8,8A8,8,0,0,1,12,20Zm-1-5.5a1.5,1.5,0,1,1,1.5-1.5A1.5,1.5,0,0,1,11,14.5Zm4-3A1.5,1.5,0,1,1,16.5,10,1.5,1.5,0,0,1,15,11.5Z"/>
+                    <path d="M12,6c-1.5,1.5-3,1-4,3,1.5.5,2,2,4,2s2.5-1.5,4-2C15,7,13.5,7.5,12,6Z"/>
+                </svg>
+                <span class="font-serif font-bold text-lg sm:text-xl tracking-wide text-amber-400">Ата-баба Аманаты</span>
+            </div>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#about" class="hover:text-amber-400 transition-colors">Тарихи негіз</a>
+                <a href="#migration" class="hover:text-amber-400 transition-colors">Көшпелі жүйе</a>
+                <a href="#taboos" class="hover:text-amber-400 transition-colors">Тыйымдар</a>
+                <a href="#quiz" class="hover:text-amber-400 transition-colors">Сынақ-тест</a>
+                <a href="#board" class="hover:text-amber-400 transition-colors">Үндеу тақтасы</a>
+                <a href="#comic" class="hover:text-amber-400 transition-colors text-amber-400 font-bold border-b-2 border-amber-400">Өсиет комиксі</a>
+            </nav>
+            <div class="flex items-center space-x-2">
+                <span class="bg-emerald-800 text-amber-400 text-xs px-2.5 py-1 rounded-full border border-emerald-700 font-semibold uppercase tracking-wider">7-сынып. Тарих</span>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- HERO БӨЛІМІ (БАСТЫ БЕТ) -->
+    <section class="relative bg-gradient-to-br from-emerald-950 via-emerald-900 to-teal-950 text-white overflow-hidden py-16 sm:py-24">
+        <!-- Декоративті фондағы дөңгелектер -->
+        <div class="absolute -top-12 -left-12 w-64 h-64 bg-emerald-800/20 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-12 -right-12 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">
+                        Экологиялық сауаттылық пен тарихи сана
+                    </span>
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-serif font-extrabold leading-tight text-white">
+                        Экологиялық мәдениетті қалыптастырудағы <span class="text-amber-400">қазақ халқының тарихи тәжірибесі</span>
+                    </h1>
+                    <p class="text-base sm:text-lg text-emerald-100/90 leading-relaxed max-w-2xl">
+                        Ұлы Дала көшпелілері табиғаттың бір бөлшегі ретінде өмір сүрді. Олар қоршаған ортаға зиян келтірмей, биосфераның тепе-теңдігін сақтаудың бірегей далалық кодексін қалыптастырды.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#about" class="px-6 py-3 bg-amber-500 hover:bg-amber-600 text-emerald-950 font-bold rounded-lg transition-all transform hover:-translate-y-0.5 shadow-lg flex items-center gap-2">
+                            Саяхатты бастау
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                        </a>
+                        <a href="#quiz" class="px-6 py-3 bg-emerald-800/40 hover:bg-emerald-800/60 border border-emerald-700 text-white font-semibold rounded-lg transition-all">
+                            Біліміңді тексер
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Көрнекілік бейнесі (Балама сурет орнына SVG-мен салынған эстетикалық ұялы киіз үй мен дала композициясы) -->
+                <div class="lg:col-span-5 mt-12 lg:mt-0 relative flex justify-center">
+                    <div class="w-full max-w-[380px] sm:max-w-[420px] aspect-square rounded-2xl bg-gradient-to-tr from-emerald-800 to-emerald-600 p-8 shadow-2xl border border-emerald-700 relative overflow-hidden flex flex-col justify-between">
+                        <div class="absolute inset-0 bg-cover opacity-10 mix-blend-overlay"></div>
+                        
+                        <!-- Көшпелілер бейнесі ретіндегі сурет -->
+                        <div class="flex justify-between items-start">
+                            <span class="text-xs font-bold text-amber-400 uppercase tracking-widest">Ата-баба философиясы</span>
+                            <span class="text-3xl">🦅</span>
+                        </div>
+                        
+                        <div class="my-auto space-y-4 text-center">
+                            <div class="mx-auto w-24 h-24 bg-emerald-950/60 rounded-full flex items-center justify-center border-2 border-amber-400">
+                                <span class="text-4xl">🌳</span>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-amber-300">«Табиғат — адам анасы»</h3>
+                            <p class="text-xs text-emerald-100">Ата-бабаларымыз әрбір бұлаққа, ағашқа және аңға жан иесі ретінде құрметпен қараған.</p>
+                        </div>
+
+                        <div class="border-t border-emerald-700/50 pt-4 flex justify-between text-xs text-emerald-200">
+                            <span>🌿 Киелі Дала</span>
+                            <span>♻️ Жүйелі Көш</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- НЕГІЗГІ ТАРИХИ БӨЛІМ -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-20 flex-grow">
+        
+        <!-- КӨШПЕЛІЛЕР МЕН ТАБИҒАТ ҮЙЛЕСІМДІЛІГІ -->
+        <section id="about" class="space-y-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <h2 class="text-3xl font-serif font-bold text-emerald-900 mb-4">
+                    Көшпелілер мәдениеті — табиғи үйлесімділік мысалы
+                </h2>
+                <p class="text-slate-600">
+                    Көшпелі мал шаруашылығы — бұл жай ғана кәсіп емес, бұл жердің тозуына жол бермейтін, табиғат ресурстарын өте ұқыпты пайдаланатын экологиялық жүйе.
+                </p>
+            </div>
+
+            <!-- 3 Тарихи Факт -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl border border-emerald-100 shadow-sm hover:shadow-md transition-all">
+                    <div class="w-12 h-12 bg-emerald-50 rounded-lg flex items-center justify-center mb-4 text-2xl">🌱</div>
+                    <h3 class="font-bold text-lg text-emerald-900 mb-2">Табиғатпен етене жақындық</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Көшпелі қазақтар өздерін табиғаттың қожайыны емес, оның тең құқылы перзенті деп санады. Олар айналаны аялап, ағаш пен шөпті орынсыз жұлмаған.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl border border-emerald-100 shadow-sm hover:shadow-md transition-all">
+                    <div class="w-12 h-12 bg-emerald-50 rounded-lg flex items-center justify-center mb-4 text-2xl">💧</div>
+                    <h3 class="font-bold text-lg text-emerald-900 mb-2">Су көздеріне тағзым </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Суды ластау, су жағасына қоқыс тастау және бұлақ көзін бітеу ең ауыр қылмыспен тең болған. "Судың да сұрауы бар" деп, оны барынша үнемдеген.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-emerald-100 shadow-sm hover:shadow-md transition-all">
+                    <div class="w-12 h-12 bg-emerald-50 rounded-lg flex items-center justify-center mb-4 text-2xl">🐐</div>
+                    <h3 class="font-bold text-lg text-emerald-900 mb-2">Жайылымдарды аялау</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Төрт түлік малды жаюда жердің тозуын болдырмау үшін жайылымдарды маусым бойынша ауыстырып отырды. Бұл топырақтың қайта қалпына келуіне мүмкіндік берді.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- КӨШПЕЛІЛЕР КӨШІНІҢ ЖҮЙЕСІ (МАУСЫМДЫҚ ТАПСЫРМА) -->
+        <section id="migration" class="bg-emerald-50 rounded-2xl p-6 sm:p-10 border border-emerald-100">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-center">
+                <div class="lg:col-span-5 space-y-6">
+                    <h2 class="text-2xl sm:text-3xl font-serif font-bold text-emerald-900">
+                        Маусымдық көші-қонның экологиялық мәні
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base">
+                        Жайлау, күздеу, қыстау және көктеу — бұл жай ғана қоныстар емес. Бұл жер ресурстарын, өсімдіктер мен топырақты сақтаудың заманауи экологиялық ротациялық әдісі.
+                    </p>
+                    <p class="text-slate-600 text-sm sm:text-base font-semibold text-emerald-800">
+                        Әр маусымның үстіне басып, оның экологиялық маңызын зерттеп көріңіз:
+                    </p>
+                </div>
+
+                <!-- Интерактивті маусым таңдау картасы -->
+                <div class="lg:col-span-7 mt-8 lg:mt-0">
+                    <div class="grid grid-cols-2 gap-4" id="season-selector">
+                        <button onclick="showSeason('spring')" id="btn-spring" class="season-btn p-4 rounded-xl text-left border bg-white border-emerald-100 shadow-sm hover:shadow transition-all focus:outline-none focus:ring-2 focus:ring-emerald-500 active">
+                            <span class="text-2xl">🌸</span>
+                            <h4 class="font-bold text-emerald-900 mt-2">Көктеу (Көктем)</h4>
+                            <p class="text-xs text-slate-500 mt-1">Төлдеу кезеңі және алғашқы көк шөпке шығу.</p>
+                        </button>
+
+                        <button onclick="showSeason('summer')" id="btn-summer" class="season-btn p-4 rounded-xl text-left border bg-white border-emerald-100 shadow-sm hover:shadow transition-all focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                            <span class="text-2xl">☀️</span>
+                            <h4 class="font-bold text-emerald-900 mt-2">Жайлау (Жаз)</h4>
+                            <p class="text-xs text-slate-500 mt-1">Шүйгін шөпті биік тау бөктері мен өзен алқаптары.</p>
+                        </button>
+
+                        <button onclick="showSeason('autumn')" id="btn-autumn" class="season-btn p-4 rounded-xl text-left border bg-white border-emerald-100 shadow-sm hover:shadow transition-all focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                            <span class="text-2xl">🍂</span>
+                            <h4 class="font-bold text-emerald-900 mt-2">Күздеу (Күз)</h4>
+                            <p class="text-xs text-slate-500 mt-1">Қысқа дайындық және өнім жинау кезеңі.</p>
+                        </button>
+
+                        <button onclick="showSeason('winter')" id="btn-winter" class="season-btn p-4 rounded-xl text-left border bg-white border-emerald-100 shadow-sm hover:shadow transition-all focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                            <span class="text-2xl">❄️</span>
+                            <h4 class="font-bold text-emerald-900 mt-2">Қыстау (Қыс)</h4>
+                            <p class="text-xs text-slate-500 mt-1">Тау қойнауы, ық жерлердегі баспана.</p>
+                        </button>
+                    </div>
+
+                    <!-- Сипаттама карточкасы -->
+                    <div class="mt-6 bg-white p-5 rounded-xl border border-emerald-100 shadow-md" id="season-details">
+                        <h4 class="font-bold text-lg text-emerald-900 flex items-center gap-2" id="season-title">
+                            🌸 Көктеу — экологиялық маңызы
+                        </h4>
+                        <p class="text-slate-600 text-sm mt-3 leading-relaxed" id="season-desc">
+                            Көктемгі жайылым (Көктеу) — қар еріп, жердің алғаш бусанған кезінде пайдаланылады. Мал бұл кезде қысқы қоныстан алыстап, жаңа шыққан жас шөпті жейді. Көшпелілер қыстаудың айналасындағы топырақ пен өсімдік жамылғысының демалуына мүмкіндік береді.
+                        </p>
+                        <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-emerald-700" id="season-rule">
+                            💡 Тарихи сабақ: Жерді тоздырмау мақсатында малды бір орында ұзақ ұстамай, тез арада келесі қонысқа көшу маңызды болды.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ТЫЙЫМДАР МЕН ЫРЫМДАР — ЕЖЕЛГІ ЭКО-Ережелер -->
+        <section id="taboos" class="space-y-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <span class="text-emerald-700 font-bold text-sm uppercase tracking-wider">Экологиялық кодекс</span>
+                <h2 class="text-3xl font-serif font-bold text-emerald-900 mt-2">
+                    Тыйым сөздер мен дәстүрлердің ғылыми мәні
+                </h2>
+                <p class="text-slate-600 mt-2">
+                    Қазақ халқының дәстүрлі тыйымдары бүгінгі экологиялық ережелердің негізі болып табылады. Олар жас ұрпақты табиғатты аялауға бейсаналы түрде тәрбиелеген.
+                </p>
+            </div>
+
+            <!-- ИНТЕРАКТИВТІ СЛАЙДЕР/ТАҚТА -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Тыйым 1 -->
+                <div class="bg-white p-6 rounded-xl border border-emerald-50 shadow-sm hover:-translate-y-1 transition-all">
+                    <span class="text-3xl">🚫💧</span>
+                    <h3 class="font-bold text-emerald-900 mt-4 mb-2">«Суға түкірме, ластама!»</h3>
+                    <div class="text-xs font-medium text-amber-600 mb-2">Экологиялық түсіндірмесі:</div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Бактериологиялық ластанудың алдын алу. Ашық су көздерінен бүкіл ауыл су ішкендіктен, су тазалығы індет тарамауының басты кепілі болды.
+                    </p>
+                </div>
+
+                <!-- Тыйым 2 -->
+                <div class="bg-white p-6 rounded-xl border border-emerald-50 shadow-sm hover:-translate-y-1 transition-all">
+                    <span class="text-3xl">🌳🚫</span>
+                    <h3 class="font-bold text-emerald-900 mt-4 mb-2">«Жас ағашты кеспе!»</h3>
+                    <div class="text-xs font-medium text-amber-600 mb-2">Экологиялық түсіндірмесі:</div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Орман мен жасыл желек — оттегі көзі және топырақтың эрозияға ұшырауын тоқтататын табиғи қорғаныс. «Бір тал кессең, он тал ек» ұраны осыдан шыққан.
+                    </p>
+                </div>
+
+                <!-- Тыйым 3 -->
+                <div class="bg-white p-6 rounded-xl border border-emerald-50 shadow-sm hover:-translate-y-1 transition-all">
+                    <span class="text-3xl">🥚🪹</span>
+                    <h3 class="font-bold text-emerald-900 mt-4 mb-2">«Құстың ұясын бұзба!»</h3>
+                    <div class="text-xs font-medium text-amber-600 mb-2">Экологиялық түсіндірмесі:</div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Биоәртүрлілікті сақтау. Құстар зиянкес жәндіктерді жояды. Ұя бұзу экожүйедегі биологиялық баланстың бұзылуына әкеледі.
+                    </p>
+                </div>
+
+                <!-- Тыйым 4 -->
+                <div class="bg-white p-6 rounded-xl border border-emerald-50 shadow-sm hover:-translate-y-1 transition-all">
+                    <span class="text-3xl">🐜🚫</span>
+                    <h3 class="font-bold text-emerald-900 mt-4 mb-2">«Құмырсқаның илеуін баспа!»</h3>
+                    <div class="text-xs font-medium text-amber-600 mb-2">Экологиялық түсіндірмесі:</div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Құмырсқалар — «орман санитарлары». Олар топырақты қопсытып, оны оттегімен байытады. Илеуді бұзу топырақ құнарлылығына әсер етеді.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ИНТЕРАКТИВТІ СЫНАҚ (ТЕСТ КЕЗЕҢІ) -->
+        <section id="quiz" class="bg-white rounded-2xl p-6 sm:p-10 border border-emerald-100 shadow-md">
+            <div class="max-w-3xl mx-auto space-y-6">
+                <div class="text-center">
+                    <span class="text-xs font-semibold uppercase tracking-widest text-emerald-800">Білімді бекіту</span>
+                    <h2 class="text-2xl sm:text-3xl font-serif font-bold text-emerald-900 mt-2">Эко-тарихи викторина</h2>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-1">7-сыныпқа арналған тақырыптық деңгейді тексеріп көр</p>
+                </div>
+
+                <!-- Тест Көрсеткіші -->
+                <div class="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+                    <div id="quiz-progress" class="bg-emerald-600 h-full transition-all duration-300" style="width: 20%;"></div>
+                </div>
+
+                <!-- Сұрақ Аймағы -->
+                <div class="bg-emerald-50/50 p-6 rounded-xl border border-emerald-100" id="quiz-box">
+                    <span class="text-xs text-emerald-800 font-bold" id="question-counter">1/5 Сұрақ</span>
+                    <h3 class="font-bold text-lg text-emerald-950 mt-1 mb-4" id="question-text">
+                        «Бұлақтың көзін бітеме» деген тыйым сөздің басты мағынасы қандай?
+                    </h3>
+
+                    <div class="space-y-3" id="options-container">
+                        <!-- Жауаптар скриптпен салынады -->
+                    </div>
+                </div>
+
+                <!-- Нәтиже Аймағы (Жасырын болады) -->
+                <div id="quiz-result" class="hidden bg-emerald-50 border border-emerald-100 p-6 rounded-xl text-center space-y-4">
+                    <span class="text-4xl">🏆</span>
+                    <h3 class="font-bold text-xl text-emerald-900">Сынақ аяқталды!</h3>
+                    <p class="text-slate-600" id="result-text">Сіздің нәтижеңіз: 5-тен 4 дұрыс жауап.</p>
+                    <div class="p-4 bg-white rounded-lg border border-emerald-100 max-w-md mx-auto text-xs text-left" id="result-feedback">
+                        Баға: Өте жақсы! Табиғат құндылықтарын жақсы меңгергенсіз.
+                    </div>
+                    <button onclick="resetQuiz()" class="px-5 py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white rounded-lg font-semibold text-sm transition-all">
+                        Қайтадан бастау
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ҮНДЕУ ТАҚТАСЫ (AMANAТ BOARD) -->
+        <section id="board" class="space-y-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <span class="text-emerald-700 font-bold text-sm uppercase tracking-wider">Біздің аманат</span>
+                <h2 class="text-3xl font-serif font-bold text-emerald-900 mt-2">
+                    Экологиялық аманат қабырғасы
+                </h2>
+                <p class="text-slate-600 mt-2">
+                    Ата-баба өсиетін бүгінгі өмірде қалай орындаймыз? Өзіңіздің экологиялық уәдеңізді немесе ұсынысыңызды қалдырыңыз. Ол тақтаға бірден қосылады!
+                </p>
+            </div>
+
+            <!-- Жазу Формасы және Тақта Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Форма -->
+                <div class="lg:col-span-4 bg-white p-6 rounded-xl border border-emerald-100 shadow-sm space-y-4 h-fit">
+                    <h3 class="font-bold text-emerald-900 text-lg">Аманатқа үлес қос</h3>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-500 mb-1">Есіміңіз / Сыныбыңыз</label>
+                        <input type="text" id="pledge-author" placeholder="Мысалы: Әлихан, 7-сынып" class="w-full border border-slate-200 p-2.5 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-500 mb-1">Экологиялық уәдеңіз немесе үндеуіңіз</label>
+                        <textarea id="pledge-text" rows="3" placeholder="Мысалы: Өзен бойымен өткенде қоқыс тастамаймын және суды үнемдеймін..." class="w-full border border-slate-200 p-2.5 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+                    </div>
+                    <button onclick="addPledge()" class="w-full py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white font-bold rounded-lg text-sm transition-all shadow">
+                        Аманатқа жазу
+                    </button>
+                    <div id="pledge-error" class="hidden text-xs text-red-500 text-center">Барлық жолды толтырыңыз!</div>
+                </div>
+
+                <!-- Тақта -->
+                <div class="lg:col-span-8 space-y-4">
+                    <h3 class="font-bold text-emerald-900 text-lg">Оқушылардың уәделері:</h3>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" id="pledges-grid">
+                        <!-- Скриптпен уәделер орналасады -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ЖАҢА БӨЛІМ: ТӘРБИЕЛІК КОМИКС -->
+        <section id="comic" class="bg-gradient-to-tr from-emerald-950 to-emerald-900 text-white rounded-2xl p-6 sm:p-10 border border-emerald-800 shadow-xl scroll-mt-20">
+            <div class="max-w-6xl mx-auto space-y-8">
+                <div class="text-center max-w-2xl mx-auto space-y-2">
+                    <span class="text-amber-400 font-bold text-xs uppercase tracking-widest bg-emerald-800/60 px-3 py-1 rounded-full border border-emerald-700">Тәрбиелік суретті әңгіме</span>
+                    <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white">«Атамның табиғатты қорғау өсиеті» комиксі</h2>
+                    <p class="text-emerald-200 text-xs sm:text-sm">
+                        Суреттегі әр оқиға желісін басып, ата мен баланың арасындағы маңызды экологиялық диалогты тереңірек оқып көріңіз.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Комикс суреті -->
+                    <div class="lg:col-span-7 flex justify-center">
+                        <div class="relative bg-white p-3 rounded-xl shadow-2xl border-4 border-amber-500/30 overflow-hidden group">
+                            <img src="image.png" alt="Қазақ дәстүрлері: Табиғатпен үйлесікте" class="max-h-[600px] w-auto h-auto rounded-lg object-contain transition-transform duration-300 group-hover:scale-[1.02]" id="comic-main-img" onerror="handleImageError(this)">
+                            <div class="absolute bottom-4 right-4 bg-emerald-900/95 text-amber-400 text-xs px-2.5 py-1.5 rounded-md font-semibold border border-emerald-700 shadow-md">
+                                🔍 Үлкейту үшін суретке тән ерекшелік
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Интерактивті мәтіндік түсіндірмелер мен Сабақтар -->
+                    <div class="lg:col-span-5 space-y-4">
+                        <h3 class="font-serif text-lg sm:text-xl font-bold text-amber-400 flex items-center gap-2">
+                            📖 Оқиға желісі бойынша саяхат:
+                        </h3>
+                        
+                        <div class="space-y-3 max-h-[450px] overflow-y-auto pr-2 custom-scrollbar" id="comic-guide-list">
+                            <!-- 1-бөлім -->
+                            <button onclick="highlightComicScene(1, 'Балақай Айбар қолындағы кәмпит қағазы мен бос бөтелкені суға лақтырып: «Ештеңе етпес, бір бөтелкеден не болады?» деп ойлайды. Осы сәтте оның қасына Қадыр атасы келеді.')" class="comic-step-btn w-full text-left p-3.5 rounded-lg border border-emerald-800 bg-emerald-900/40 hover:bg-emerald-800/70 transition-all text-xs flex gap-3 focus:outline-none focus:ring-2 focus:ring-amber-500 active-step">
+                                <span class="bg-amber-500 text-emerald-950 font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">1</span>
+                                <div>
+                                    <h4 class="font-bold text-amber-300 text-sm">Өзен жағасындағы сабақ</h4>
+                                    <p class="text-emerald-100/80 mt-1">«Ештеңе етпес, бір бөтелкеден не болады?»</p>
+                                </div>
+                            </button>
+
+                            <!-- 2-бөлім -->
+                            <button onclick="highlightComicScene(2, 'Қадыр атасы немересіне: «Балам, қазақ халқы суды киелі санаған. Суға тосқауыл болмайды, суды ластау — үлкен күнә. Бұлақтың көзін бітеме дегенді естімеп пе едің?» — деп судың өмір екенін түсіндіреді.')" class="comic-step-btn w-full text-left p-3.5 rounded-lg border border-emerald-800 bg-emerald-900/40 hover:bg-emerald-800/70 transition-all text-xs flex gap-3 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                <span class="bg-emerald-800 text-amber-400 font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">2</span>
+                                <div>
+                                    <h4 class="font-bold text-amber-300 text-sm">Ата-бабалар даналығы</h4>
+                                    <p class="text-emerald-100/80 mt-1">«Бұлақтың көзін бітеме...»</p>
+                                </div>
+                            </button>
+
+                            <!-- 3-бөлім -->
+                            <button onclick="highlightComicScene(3, 'Атасы ағаштағы құстың ұясын көрсетіп, «Құстың ұясын бұзба» деген тыйымның экологиялық мәнін айтады. Айбар табиғаттың нәзіктігін ұғынып, оны қорғауға уәде береді.')" class="comic-step-btn w-full text-left p-3.5 rounded-lg border border-emerald-800 bg-emerald-900/40 hover:bg-emerald-800/70 transition-all text-xs flex gap-3 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                <span class="bg-emerald-800 text-amber-400 font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">3</span>
+                                <div>
+                                    <h4 class="font-bold text-amber-300 text-sm">Құс ұяларын қорғау</h4>
+                                    <p class="text-emerald-100/80 mt-1">«Құстың ұясын бұзба» ережесі.</p>
+                                </div>
+                            </button>
+
+                            <!-- 4-бөлім -->
+                            <button onclick="highlightComicScene(4, 'Айбар өз қателігін түсініп, достарын жинайды. Олар бірлесіп өзен жағалауындағы барлық қоқыстарды жинап, су бойын тап-таза етеді. Достары: «Табиғатты қорғау өзімізден басталады!» деп ұрандатады.')" class="comic-step-btn w-full text-left p-3.5 rounded-lg border border-emerald-800 bg-emerald-900/40 hover:bg-emerald-800/70 transition-all text-xs flex gap-3 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                <span class="bg-emerald-800 text-amber-400 font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">4</span>
+                                <div>
+                                    <h4 class="font-bold text-amber-300 text-sm">Өзен жағалауын тазалау</h4>
+                                    <p class="text-emerald-100/80 mt-1">Бірлік пен белсенді экологиялық акция.</p>
+                                </div>
+                            </button>
+
+                            <!-- 5-бөлім -->
+                            <button onclick="highlightComicScene(5, 'Тазаланған өзен жағасына балалар аталарымен бірге жас ағаштар отырғызады. «Атамыз айтқандай: бір тал кессең, он тал ек,» — деп Айбар мақтанышпен алғашқы көшетін егеді.')" class="comic-step-btn w-full text-left p-3.5 rounded-lg border border-emerald-800 bg-emerald-900/40 hover:bg-emerald-800/70 transition-all text-xs flex gap-3 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                <span class="bg-emerald-800 text-amber-400 font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">5</span>
+                                <div>
+                                    <h4 class="font-bold text-amber-300 text-sm">Ағаш отырғызу</h4>
+                                    <p class="text-emerald-100/80 mt-1">Жасыл болашаққа салынған алғашқы қадам.</p>
+                                </div>
+                            </button>
+
+                            <!-- 6-бөлім -->
+                            <button onclick="highlightComicScene(6, 'Айбар атасына: «Ата, мен табиғатты аялауға, дәстүрлерімізді сақтауға және оны басқаларға үйретуге уәде беремін!» деп бата алады. Атасы риза болып батасын береді.')" class="comic-step-btn w-full text-left p-3.5 rounded-lg border border-emerald-800 bg-emerald-900/40 hover:bg-emerald-800/70 transition-all text-xs flex gap-3 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                <span class="bg-emerald-800 text-amber-400 font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">6</span>
+                                <div>
+                                    <h4 class="font-bold text-amber-300 text-sm">Табиғатқа берілген уәде</h4>
+                                    <p class="text-emerald-100/80 mt-1">Атаның жылы лебізі мен Аманаттың қабылдануы.</p>
+                                </div>
+                            </button>
+                        </div>
+
+                        <!-- Егжей-тегжейлі сипаттама экраны -->
+                        <div class="p-4 bg-emerald-950/80 border border-emerald-700 rounded-xl" id="comic-detail-card">
+                            <span class="text-xs font-bold uppercase text-amber-400 tracking-wider">Оқиға мазмұны:</span>
+                            <p class="text-emerald-100 text-xs sm:text-sm mt-1.5 leading-relaxed" id="comic-detail-text">
+                                Балақай Айбар қолындағы кәмпит қағазы мен бос бөтелкені суға лақтырып: «Ештеңе етпес, бір бөтелкеден не болады?» деп ойлайды. Осы сәтте оның қасына Қадыр атасы келеді.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- АЯҚТАЛУ БӨЛІМІ (FOOTER) -->
+    <footer class="bg-emerald-950 text-emerald-100 py-12 border-t border-emerald-900 mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                <div class="space-y-4">
+                    <h4 class="font-serif font-bold text-amber-400 text-lg">Ата-баба Аманаты</h4>
+                    <p class="text-xs text-emerald-200 max-w-xs leading-relaxed">
+                        Қазақ халқының тарихи экологиялық тәжірибесі — бүгінгі жаһандық экологиялық мәселелерді шешудің таптырмас кілті.
+                    </p>
+                </div>
+                <div class="space-y-2">
+                    <h5 class="font-bold text-sm text-amber-500 uppercase tracking-wider">Пайдалы сілтемелер</h5>
+                    <ul class="text-xs space-y-1 text-emerald-200">
+                        <li><a href="#about" class="hover:underline">Тарихи зерттеу</a></li>
+                        <li><a href="#migration" class="hover:underline">Көшпелілер өмірі</a></li>
+                        <li><a href="#taboos" class="hover:underline">Дәстүрлі тыйымдар</a></li>
+                        <li><a href="#quiz" class="hover:underline">Білім сынағы</a></li>
+                        <li><a href="#comic" class="hover:underline">Өсиет комиксі</a></li>
+                    </ul>
+                </div>
+                <div class="space-y-2">
+                    <h5 class="font-bold text-sm text-amber-500 uppercase tracking-wider">Сабаққа арналған</h5>
+                    <p class="text-xs text-emerald-200">
+                        Пәні: Қазақстан тарихы <br>
+                        Деңгейі: 7-сынып оқу бағдарламасы бойынша <br>
+                        Бағыты: «Экологиялық мәдениет және құндылық»
+                    </p>
+                </div>
+            </div>
+
+            <div class="border-t border-emerald-900 mt-8 pt-6 text-center text-xs text-emerald-400/80">
+                © 2026 Ата-баба Аманаты — Экологиялық Білім Порталы. Барлық құқықтар қорғалған.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS ЛОГИКАСЫ -->
+    <script>
+        // --- 1. КӨШПЕЛІЛЕР МАУСЫМЫ СЕЛЕКТОРЫ ---
+        const seasons = {
+            spring: {
+                title: "🌸 Көктеу — экологиялық маңызы",
+                desc: "Көктемгі жайылым (Көктеу) — қар еріп, жердің алғаш бусанған кезінде пайдаланылады. Мал бұл кезде қысқы қоныстан алыстап, жаңа шыққан жас шөпті жейді. Көшпелілер қыстаудың айналасындағы топырақ пен өсімдік жамылғысының демалуына мүмкіндік береді.",
+                rule: "💡 Тарихи сабақ: Жерді тоздырмау мақсатында малды бір орында ұзақ ұстамай, тез арада келесі қонысқа көшу маңызды болды."
+            },
+            summer: {
+                title: "☀️ Жайлау — экологиялық маңызы",
+                desc: "Жазғы жайылым (Жайлау) — биік тау беткейлері мен өзен бойлары. Салқын ауа мен мол шөп малдың тез семіруіне мүмкіндік береді. Осы кезеңде төменгі жазықтағы топырақ демалып, күзгі-қысқы маусымдарға шөптің өсуіне жағдай жасалады.",
+                rule: "💡 Тарихи сабақ: Жер ресурстарын табиғи түрде кезекпен пайдалану (ротация) — қазіргі экология ғылымының алтын ережесі."
+            },
+            autumn: {
+                title: "🍂 Күздеу — экологиялық маңызы",
+                desc: "Күзгі жайылым (Күздеу) — малды суық түскенше оттататын қоныс. Шөптің тұқымы жерге түсіп, келесі жылға бекіп қалуы үшін күздеу аймақтарын өте ұқыпты таңдаған. Бұл кезде шөп шабылып, малдың қысқы азығы дайындалады.",
+                rule: "💡 Тарихи сабақ: Табиғаттың келесі маусымдық циклге дайындалуына кедергі келтірмеу, жайылым топырағын қорғау."
+            },
+            winter: {
+                title: "❄️ Қыстау — экологиялық маңызы",
+                desc: "Қысқы қоныс (Қыстау) — негізінен желден таса, тау етектеріндегі ықтасындар мен өзен аңғарларында орналасты. Малды терең қардан қорғау үшін қалың шөбі бар жерлер таңдалатын. Қыстауда малдың азығы үнемді жұмсалып, қоршаған ортаға ең аз салмақ түсірілді.",
+                rule: "💡 Тарихи сабақ: Табиғаттың қатал кезеңінде энергияны үнемдеп, қоршаған ортамен бірлесіп өмір сүру тәжірибесі."
+            }
+        };
+
+        function showSeason(seasonKey) {
+            // Батырмаларды активсіз ету
+            document.querySelectorAll('.season-btn').forEach(btn => {
+                btn.classList.remove('bg-emerald-100', 'border-emerald-400', 'ring-2', 'ring-emerald-500');
+                btn.classList.add('bg-white', 'border-emerald-100');
+            });
+
+            // Таңдалған батырманы белсенді ету
+            const activeBtn = document.getElementById(`btn-${seasonKey}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('bg-white', 'border-emerald-100');
+                activeBtn.classList.add('bg-emerald-100', 'border-emerald-400', 'ring-2', 'ring-emerald-500');
+            }
+
+            // Мазмұнды жаңарту
+            document.getElementById('season-title').innerText = seasons[seasonKey].title;
+            document.getElementById('season-desc').innerText = seasons[seasonKey].desc;
+            document.getElementById('season-rule').innerText = seasons[seasonKey].rule;
+        }
+
+        // --- 2. ИНТЕРАКТИВТІ ВИКТОРИНА ---
+        const quizQuestions = [
+            {
+                question: "«Бұлақтың көзін бітеме» деген тыйымның экологиялық мағынасы қандай?",
+                options: [
+                    "Су көздерінің табиғи ағысын сақтап, ластану мен құрғап кетуден қорғау.",
+                    "Бұлақ маңына киіз үй тікпеуді қадағалау.",
+                    "Тек қана үлкен өзендерді пайдалану.",
+                    "Бұлақты тереңдету жұмыстарын жүргізу."
+                ],
+                correct: 0,
+                feedback: "Дұрыс! Бұлақтар — өзендер мен көлдердің бастауы. Олардың көзін бітемеу су балансын сақтауға мүмкіндік береді."
+            },
+            {
+                question: "Көшпелілердің жайылымдарды маусым бойынша (жайлау, күздеу, қыстау, көктеу) бөліп пайдалануының басты экологиялық мақсаты не?",
+                options: [
+                    "Көрші тайпалармен кездесуді жеңілдету.",
+                    "Топырақтың тозуын, шөптің тықырланып жойылып кетуін болдырмау, жерге демалыс беру.",
+                    "Мал санын шексіз көбейту.",
+                    "Аң аулау маусымдарын реттеу."
+                ],
+                correct: 1,
+                feedback: "Дұрыс! Маусымдық ротация жайылымдарды эрозиядан сақтап, өсімдіктердің қайта қалпына келуіне жағдай жасайды."
+            },
+            {
+                question: "Қазақта «Бір тал кессең...» деп басталатын экологиялық мәні бар мақалды аяқтаңыз:",
+                options: [
+                    "...орнына ештеңе екпе.",
+                    "...орманнан айналып өт.",
+                    "...он тал ек.",
+                    "...балтаңды ұстап қал."
+                ],
+                correct: 2,
+                feedback: "Керемет! «Бір тал кессең, он тал ек» — жасыл желектерді молайтып, табиғат балансын сақтауға шақырады."
+            },
+            {
+                question: "«Обал болады» деген ұғым көшпелі қазақ дүниетанымында нені білдірген?",
+                options: [
+                    "Тек мал союмен байланысты діни ереже.",
+                    "Қоршаған ортаға, жануарлар мен өсімдіктерге зиян келтірмеудің моральдық-экологиялық заңы.",
+                    "Ауыл ақсақалдарының арнайы бұйрығы.",
+                    "Табиғи апаттардан қорғану тәсілі."
+                ],
+                correct: 1,
+                feedback: "Дұрыс! «Обал» — әрбір тірі жанның, судың, тіпті топырақтың да киесі бар екенін, оларға зиян келтіруге болмайтынын түсіндіретін басты ұғым."
+            },
+            {
+                question: "Дәстүрлі қазақ қоғамында құстардың немесе аңдардың қай кездегі ауланылуына қатаң тыйым салынған?",
+                options: [
+                    "Қыс айларында.",
+                    "Олардың төлдеу немесе жұмыртқалау (көктем) кезеңінде.",
+                    "Күзгі жиын-терін уақытында.",
+                    "Тек түн мезгілінде."
+                ],
+                correct: 1,
+                feedback: "Дұрыс! Жануарлар мен құстардың көбею кезеңінде оларды аулауға тыйым салынуы — популяцияны сақтаудың заманауи экологиялық қағидаты."
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let score = 0;
+
+        function renderQuestion() {
+            if (currentQuestionIndex >= quizQuestions.length) {
+                showQuizResults();
+                return;
+            }
+
+            const question = quizQuestions[currentQuestionIndex];
+            
+            // Прогресс барын жаңарту
+            const progressPercent = ((currentQuestionIndex + 1) / quizQuestions.length) * 100;
+            document.getElementById('quiz-progress').style.width = `${progressPercent}%`;
+
+            // Мәтіндерді жаңарту
+            document.getElementById('question-counter').innerText = `${currentQuestionIndex + 1}/${quizQuestions.length} Сұрақ`;
+            document.getElementById('question-text').innerText = question.question;
+
+            // Жауап опцияларын салу
+            const container = document.getElementById('options-container');
+            container.innerHTML = '';
+
+            question.options.forEach((option, idx) => {
+                const btn = document.createElement('button');
+                btn.className = "w-full text-left p-3.5 rounded-lg border border-slate-200 bg-white hover:bg-emerald-50 hover:border-emerald-300 transition-all text-sm flex items-start gap-3 focus:outline-none";
+                btn.onclick = () => handleAnswer(idx);
+                btn.innerHTML = `
+                    <span class="font-bold text-emerald-700 bg-emerald-50 w-6 h-6 rounded-full flex items-center justify-center text-xs shrink-0">${String.fromCharCode(65 + idx)}</span>
+                    <span>${option}</span>
+                `;
+                container.appendChild(btn);
+            });
+        }
+
+        function handleAnswer(selectedIdx) {
+            const question = quizQuestions[currentQuestionIndex];
+            const isCorrect = selectedIdx === question.correct;
+
+            if (isCorrect) {
+                score++;
+            }
+
+            // Пайдаланушыға кері байланыс жасау (модальсіз, әдемі визуалды жауап)
+            const container = document.getElementById('options-container');
+            const buttons = container.getElementsByTagName('button');
+
+            for (let i = 0; i < buttons.length; i++) {
+                buttons[i].disabled = true; // батырмаларды құлыптау
+                if (i === question.correct) {
+                    buttons[i].className = "w-full text-left p-3.5 rounded-lg border-2 border-green-500 bg-green-50 text-sm flex items-start gap-3 transition-all";
+                } else if (i === selectedIdx && !isCorrect) {
+                    buttons[i].className = "w-full text-left p-3.5 rounded-lg border-2 border-red-500 bg-red-50 text-sm flex items-start gap-3 transition-all";
+                } else {
+                    buttons[i].className = "w-full text-left p-3.5 rounded-lg border border-slate-100 bg-slate-50 opacity-60 text-sm flex items-start gap-3 transition-all";
+                }
+            }
+
+            // Шағын түсініктеме хабарламасын қосу
+            const feedbackBox = document.createElement('div');
+            feedbackBox.className = `mt-4 p-3.5 rounded-lg text-xs leading-relaxed ${isCorrect ? 'bg-green-100/70 text-green-800' : 'bg-amber-100/70 text-amber-950'}`;
+            feedbackBox.innerHTML = `<strong>${isCorrect ? '✓ Дұрыс!' : '✗ Қате.'}</strong> ${question.feedback}`;
+            container.appendChild(feedbackBox);
+
+            // Келесі сұраққа өту батырмасын шығару
+            const nextBtn = document.createElement('button');
+            nextBtn.className = "mt-4 px-5 py-2 bg-emerald-700 hover:bg-emerald-800 text-white rounded-lg text-sm font-semibold transition-all float-right";
+            nextBtn.innerText = currentQuestionIndex === quizQuestions.length - 1 ? "Нәтижені көру" : "Келесі сұрақ";
+            nextBtn.onclick = () => {
+                currentQuestionIndex++;
+                renderQuestion();
+            };
+            container.appendChild(nextBtn);
+        }
+
+        function showQuizResults() {
+            document.getElementById('quiz-box').classList.add('hidden');
+            const resultDiv = document.getElementById('quiz-result');
+            resultDiv.classList.remove('hidden');
+
+            document.getElementById('result-text').innerText = `Сынақ аяқталды! Сіздің нәтижеңіз: ${quizQuestions.length} сұрақтан ${score} дұрыс жауап.`;
+            
+            let feedback = "";
+            if (score === quizQuestions.length) {
+                feedback = "Баға: Керемет! 🏆 Сіз қазақ халқының экологиялық мұрасын өте жоғары деңгейде білесіз және даланың нағыз қорғаушысысыз!";
+            } else if (score >= 3) {
+                feedback = "Баға: Жақсы! 👍 Экологиялық дәстүрлерден хабарыңыз бар. Кейбір сұрақтарды қайта қарап шығуға болады.";
+            } else {
+                feedback = "Баға: Талпын! 📚 Материалды қайта оқып шығуды ұсынамыз. Ата-баба өсиетін білу — бәрімізге парыз.";
+            }
+            document.getElementById('result-feedback').innerText = feedback;
+        }
+
+        function resetQuiz() {
+            currentQuestionIndex = 0;
+            score = 0;
+            document.getElementById('quiz-box').classList.remove('hidden');
+            document.getElementById('quiz-result').classList.add('hidden');
+            renderQuestion();
+        }
+
+
+        // --- 3. АМАНАТ ТАҚТАСЫ (PLEDGE BOARD) ---
+        // Жүктеу кезінде бастапқы деректер
+        let pledges = [
+            { id: 1, author: "Санжар, 7-сынып", text: "Ауылға барғанда әрқашан өзен бойын тазалап, достарыма суға қоқыс лақтыруға болмайтынын түсіндіремін!" },
+            { id: 2, author: "Амина, 7-сынып", text: "Ағаштарды сындырмаймын және биыл көктемде ауламызға үш жас көшет отырғызуға уәде беремін." },
+            { id: 3, author: "Данияр, 7-сынып", text: "Шөпті текке жұлмау керек деген қағиданы ұстанып, табиғатты барынша аялаймын." }
+        ];
+
+        // LocalStorage-тан оқу
+        if (localStorage.getItem('eco_pledges')) {
+            pledges = JSON.parse(localStorage.getItem('eco_pledges'));
+        }
+
+        function renderPledges() {
+            const container = document.getElementById('pledges-grid');
+            container.innerHTML = '';
+
+            pledges.forEach(item => {
+                const card = document.createElement('div');
+                card.className = "bg-white p-5 rounded-xl border border-emerald-100 shadow-sm relative hover:shadow-md transition-all flex flex-col justify-between";
+                card.innerHTML = `
+                    <div>
+                        <span class="text-emerald-700 text-sm">✍️</span>
+                        <p class="text-slate-700 text-sm italic mt-2">"${item.text}"</p>
+                    </div>
+                    <div class="mt-4 pt-2 border-t border-slate-100 flex justify-between items-center text-xs">
+                        <span class="font-semibold text-emerald-900">${item.author}</span>
+                        <span class="text-slate-400">Сыныптас</span>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function addPledge() {
+            const authorInput = document.getElementById('pledge-author');
+            const textInput = document.getElementById('pledge-text');
+            const errorDiv = document.getElementById('pledge-error');
+
+            if (!authorInput.value.trim() || !textInput.value.trim()) {
+                errorDiv.classList.remove('hidden');
+                return;
+            }
+
+            errorDiv.classList.add('hidden');
+
+            const newPledge = {
+                id: Date.now(),
+                author: authorInput.value.trim(),
+                text: textInput.value.trim()
+            };
+
+            pledges.unshift(newPledge); // Жаңасын бірінші қылып қосу
+            localStorage.setItem('eco_pledges', JSON.stringify(pledges));
+            
+            renderPledges();
+
+            // Форманы тазарту
+            authorInput.value = '';
+            textInput.value = '';
+        }
+
+        // --- 4. ИНТЕРАКТИВТІ КОМИКС БАСҚАРУ ---
+        function handleImageError(img) {
+            if (!img.dataset.triedFallback) {
+                // 1-ші Қорғаныс: Егер URL-кодталған нұсқасы сәтсіз болса, түпнұсқа шикі мәтінді көреді
+                img.dataset.triedFallback = "raw";
+                img.src = "ChatGPT Image 5 июн. 2026 г., 22_59_59 (1).jpg";
+            } else if (img.dataset.triedFallback === "raw") {
+                // 2-ші Қорғаныс: Егер ол да болмаса, әдемі тақырыптық сурет-заглушканы салады
+                img.dataset.triedFallback = "placeholder";
+                img.src = 'https://placehold.co/600x850/064e3b/fbbf24?text=Қазақ+Дәстүрлері+Комиксі';
+            }
+        }
+
+        function playShortBeep() {
+            try {
+                const ctx = new (window.AudioContext || window.webkitAudioContext)();
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(587.33, ctx.currentTime); // D5 notes
+                gain.gain.setValueAtTime(0.05, ctx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + 0.15);
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                osc.start();
+                osc.stop(ctx.currentTime + 0.15);
+            } catch (e) {
+                console.log("Audio not supported or blocked by browser policy");
+            }
+        }
+
+        function highlightComicScene(stepNum, descriptionText) {
+            playShortBeep();
+
+            // Барлық қадамдарды белсенді емес ету
+            const buttons = document.querySelectorAll('.comic-step-btn');
+            buttons.forEach((btn, idx) => {
+                const badge = btn.querySelector('span');
+                badge.className = "bg-emerald-800 text-amber-400 font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0";
+                btn.classList.remove('active-step', 'bg-emerald-800/70', 'ring-2', 'ring-amber-500');
+                btn.classList.add('bg-emerald-900/40');
+            });
+
+            // Таңдалған қадамды белсенді ету
+            const activeBtn = buttons[stepNum - 1];
+            if (activeBtn) {
+                const badge = activeBtn.querySelector('span');
+                badge.className = "bg-amber-500 text-emerald-950 font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0";
+                activeBtn.classList.add('active-step', 'bg-emerald-800/70', 'ring-2', 'ring-amber-500');
+                activeBtn.classList.remove('bg-emerald-900/40');
+            }
+
+            // Мәтінді жаңарту
+            document.getElementById('comic-detail-text').innerText = descriptionText;
+        }
+
+        // --- БАРЛЫҒЫН ІСКЕ ҚОСУ ---
+        window.onload = function() {
+            showSeason('spring');
+            renderQuestion();
+            renderPledges();
+        };
+    </script>
+</body>
+</html>
